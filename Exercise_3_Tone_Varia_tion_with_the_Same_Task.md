@@ -32,3 +32,12 @@ We look forward to speaking with you.
 
 Sincerely,
 Abiola Ojomo
+
+3. Compare the outputs and note how the tone changes while the content stays consistent.
+- Tone: Friendly version uses warm, casual language (“We’d love to chat!”), while the professional version is more formal and structured.
+
+- Word Choice: Friendly uses conversational phrases; professional uses formal phrases like “Thank you for your application.”
+
+- Structure: Both emails contain the same key information (invitation, scheduling, next steps), but presentation differs.
+
+- Content Consistency: The purpose remains the same; only tone and style change.
